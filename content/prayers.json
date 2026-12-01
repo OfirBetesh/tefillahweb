@@ -1,0 +1,85 @@
+{
+  "version": 1,
+  "note": "Single source of content. Texts follow the printed My First Siddur (EN edition). Fields marked draft:true still need Ofir's approval.",
+  "prayers": [
+    {
+      "id": "modeh_ani",
+      "order": 1,
+      "title": { "he": "מוֹדֶה אֲנִי", "en": "Modeh Ani" },
+      "when": { "he": "כשמתעוררים בבוקר", "en": "When we wake up" },
+      "text_he": "מוֹדֶה אֲנִי לְפָנֶֽיךָ, מֶֽלֶךְ חַי וְקַיָּם, שֶׁהֶחֱזַֽרְתָּ בִּי נִשְׁמָתִי בְּחֶמְלָה; רַבָּה אֱמוּנָתֶֽךָ.",
+      "translit": "Mo-deh anee l'fa-necha Melech chai v'ka-yam, sheheh-chezarta bee neesh'matee b'chemla, rabba emoona-techa.",
+      "meaning": {
+        "he": "תודה, ה', שהחזרת לי את הנשמה הבוקר.",
+        "en": "Thank You, Hashem, for giving me back my soul this morning.",
+        "draft": true
+      },
+      "character": { "img": "assets/img/modeh-ani-boy.webp", "alt": { "he": "ילד מתעורר במיטה ואומר מודה אני", "en": "A boy waking up in bed, saying Modeh Ani" } },
+      "activity": "wake",
+      "audio": "audio/modeh_ani.mp3",
+      "timings": null,
+      "approved": { "by": null, "date": null }
+    },
+    {
+      "id": "netilat_yadayim",
+      "order": 2,
+      "title": { "he": "נְטִילַת יָדַיִם", "en": "Netilat Yadayim" },
+      "when": { "he": "אחרי שקמים מהמיטה", "en": "After we get out of bed" },
+      "text_he": "בָּרוּךְ אַתָּה יְיָ, אֱלֹהֵינוּ מֶלֶךְ הָעוֹלָם, אֲשֶׁר קִדְּשָֽׁנוּ בְּמִצְוֺתָיו, וְצִוָּֽנוּ עַל נְטִילַת יָדָֽיִם.",
+      "translit": "Ba-rooch ata Ado-nai Elo-haynoo Melech ha-o-lam, a-sher keed'sha-noo b'meetzvo-tav, v'tzee-va-noo al n'teelat yada-yeem.",
+      "song_en": "This is the way we wash our hands,\nWash our hands, wash our hands.\nThis is the way we wash our hands,\nSo early in the morning.",
+      "meaning": {
+        "he": "נוטלים ידיים כדי להתחיל את היום נקיים ומוכנים למצוות.",
+        "en": "We wash our hands to start the day clean and ready for mitzvot.",
+        "draft": true
+      },
+      "character": { "img": "assets/img/netilat-girl.webp", "alt": { "he": "ילדה נוטלת ידיים ליד הכיור", "en": "A girl washing her hands at the sink" } },
+      "activity": "wash",
+      "audio": "audio/netilat_yadayim.mp3",
+      "timings": null,
+      "approved": { "by": null, "date": null }
+    },
+    {
+      "id": "tzedakah",
+      "order": 3,
+      "title": { "he": "צְדָקָה", "en": "Tzedakah" },
+      "when": { "he": "לפני שמתפללים", "en": "Before we start to pray" },
+      "text_he": null,
+      "translit": null,
+      "song_en": "Tzedakah, Tzedakah, Tzedakah\nThat is what we give\nTo poor people,\nTo help them live,\nSo they'll have food and clothes,\nSo they'll have food and clothes.\nEven a penny a day,\nBefore we start to pray.",
+      "meaning": {
+        "he": "נותנים צדקה כדי לעזור למי שצריך, אפילו מטבע אחד בכל יום.",
+        "en": "We give tzedakah to help people who need it, even one coin a day.",
+        "draft": true
+      },
+      "character": { "img": "assets/img/tzedakah-kids.webp", "alt": { "he": "ילד וילדה נותנים מטבעות לקופת צדקה", "en": "A boy and a girl putting coins in a tzedakah box" } },
+      "activity": "coins",
+      "audio": "audio/tzedakah.mp3",
+      "timings": null,
+      "approved": { "by": null, "date": null }
+    },
+    {
+      "id": "shema",
+      "order": 4,
+      "title": { "he": "שְׁמַע יִשְׂרָאֵל", "en": "Shema" },
+      "when": { "he": "בבוקר, ובלילה לפני השינה", "en": "In the morning, and at night before sleep" },
+      "instruction": { "he": "יד ימין למעלה, על העיניים", "en": "Right hand up, over the eyes" },
+      "text_he": "שְׁמַע יִשְׂרָאֵל יְיָ אֱלֹהֵינוּ, יְיָ אֶחָד.\nבָּרוּךְ שֵׁם כְּבוֹד מַלְכוּתוֹ לְעוֹלָם וָעֶד.",
+      "translit": "Sh'ma Yees-ra-el, A-do-nai E-lo-hay-noo, A-do-nai E-chad.\nBa-rooch shaym k'vod mal-choo-to l'o-lam va-ed.",
+      "meaning": {
+        "he": "ה' הוא אלוקינו, ה' אחד.",
+        "en": "Hashem is our G-d, Hashem is One.",
+        "draft": true
+      },
+      "character": { "img": "assets/img/shema-girl.webp", "img2": "assets/img/shema-boy.webp", "alt": { "he": "ילדה מכסה את העיניים ואומרת שמע", "en": "A girl covering her eyes for Shema" } },
+      "activity": "cover",
+      "audio": "audio/shema.mp3",
+      "timings": null,
+      "approved": { "by": null, "date": null }
+    }
+  ],
+  "voice_lines": {
+    "good_morning": "audio/voice/good_morning.mp3",
+    "well_done": "audio/voice/well_done.mp3"
+  }
+}
